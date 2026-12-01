@@ -62,7 +62,7 @@ const CONFIG = {
     "images/gallery1.jpg", // 창가 베일 아래 마주 보기
     "images/gallery3.jpg", // 꽃 아치 아래 전신
     "images/gallery2.jpg", // 신부 단독
-    "images/main-arch.jpg", // 빨간 꽃
+    "images/gallery7.jpg", // 빨간 풍선꽃 든 커플 (2026-12-02 교체)
     "images/gallery4.jpg", // 클로즈업 마주 보기
     "images/gallery6.jpg", // 노을 베일
     "images/gallery5.jpg", // 하트 풍선 (메인 사진)
