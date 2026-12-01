@@ -64,7 +64,7 @@ const CONFIG = {
     "images/gallery2.jpg", // 신부 단독
     "images/gallery7.jpg", // 빨간 풍선꽃 든 커플 (2026-12-02 교체)
     "images/gallery4.jpg", // 클로즈업 마주 보기
-    "images/gallery6.jpg", // 노을 베일
+    "images/gallery8.jpg", // 노을 베일 (2026-12-02 교체)
     "images/gallery5.jpg", // 하트 풍선 (메인 사진)
   ],
 
