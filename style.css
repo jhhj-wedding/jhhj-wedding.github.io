@@ -176,6 +176,9 @@ button { font-family: inherit; cursor: pointer; }
 .transport-notice:empty { display: none; }
 
 /* ---------- 계좌 ---------- */
+/* 섹션 전체에 옅은 하늘색 음영 — 배경으로 구분되니 눈송이·구분선은 숨김 */
+#account-section { background: #eef5fb; }
+#account-section::before, #account-section::after { display: none; }
 .account-note { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
 .accordion { margin-bottom: 10px; text-align: left; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); overflow: hidden; }
 .acc-head {
